@@ -1,6 +1,6 @@
 * [Home](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/Home)
-* [Архитектура](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-* [Формат извлекаемых данных](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [Архитектура](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0)
+* [Формат извлекаемых данных](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/Формат-извлекаемых-данных)
   * [Извлечение данных из Trello](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/%D0%98%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D0%B7-Trello)
   * [Извлечение данных из GitHub](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/%D0%98%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D0%B7-GitHub)
   * [Извлечение данных из Jira](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/%D0%98%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D0%B7-Jira)
