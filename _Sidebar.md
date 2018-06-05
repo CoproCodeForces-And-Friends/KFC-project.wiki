@@ -5,4 +5,4 @@
   * [Извлечение данных из GitHub](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/%D0%98%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D0%B7-GitHub)
   * [Извлечение данных из Jira](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/%D0%98%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D0%B7-Jira)
   * [Извлечение данных из Mantis](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/%D0%98%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D0%B7-Mantis)
-* [ProTesting](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+* [ProTesting](https://github.com/CoproCodeForces-And-Friends/KFC-project/wiki/ProTesting)
