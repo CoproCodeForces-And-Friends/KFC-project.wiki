@@ -9,7 +9,7 @@
    tracker: string,
    status: string,
    creatorId: int,
-   executorId: int, //id разработчика, который делает задачу
+   executorId: int,
    url: string,
    labels: [
       string,
